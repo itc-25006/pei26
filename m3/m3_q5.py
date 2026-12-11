@@ -1,6 +1,6 @@
 list_data = {1, 9, 9, 1, 2, 7}
 
-print(max(list_data) - min(list_data) * 5)
+print(max(list_data) >= min(list_data) * 5)
 
 month = ''
 day = ''
